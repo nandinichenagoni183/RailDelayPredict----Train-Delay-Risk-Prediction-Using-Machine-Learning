@@ -43,5 +43,5 @@ This system provides predictions based on historical dataset patterns and does n
 
 ## 👨‍💻 Author
 
-**Valluri Manohar Naidu**  
+**Chenagoni Nandini**  
 B.Tech CSE
